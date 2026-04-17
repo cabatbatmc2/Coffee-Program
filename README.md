@@ -1,2 +1,2 @@
 # Coffee-Program
-Simple coffee program
+Simple coffee program made with Python
